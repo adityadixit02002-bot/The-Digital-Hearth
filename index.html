@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pregnancy Journey - The Digital Hearth</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "outline-variant": "#bbb9b2",
+              "surface-dim": "#e4e3da",
+              "error": "#af3d3b",
+              "tertiary-dim": "#5d527c",
+              "background": "#fffcf7",
+              "on-primary-container": "#42564e",
+              "secondary": "#845a4c",
+              "on-primary-fixed": "#2f433c",
+              "primary": "#546960",
+              "inverse-primary": "#e7fff3",
+              "tertiary-fixed": "#d8cafb",
+              "tertiary-fixed-dim": "#cabded",
+              "surface-tint": "#546960",
+              "surface-container": "#f6f3ec",
+              "surface": "#fffcf7",
+              "on-error": "#ffffff",
+              "on-surface": "#383833",
+              "secondary-container": "#ffdbcf",
+              "tertiary": "#695e88",
+              "surface-container-highest": "#eae8e0",
+              "on-primary": "#ffffff",
+              "primary-fixed-dim": "#c3dacf",
+              "secondary-fixed-dim": "#fec8b6",
+              "on-primary-fixed-variant": "#4b6057",
+              "on-tertiary-container": "#4c416a",
+              "on-secondary-fixed": "#5a3629",
+              "error-dim": "#67040d",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#65655e",
+              "on-tertiary-fixed-variant": "#554a73",
+              "on-tertiary-fixed": "#382e55",
+              "surface-variant": "#eae8e0",
+              "error-container": "#fa746f",
+              "tertiary-container": "#d8cafb",
+              "on-secondary-container": "#6f483a",
+              "secondary-dim": "#764f40",
+              "surface-bright": "#fffcf7",
+              "surface-container-high": "#f0eee6",
+              "primary-container": "#d1e8dd",
+              "primary-dim": "#485d54",
+              "on-tertiary": "#ffffff",
+              "secondary-fixed": "#ffdbcf",
+              "on-error-container": "#6e0a12",
+              "outline": "#81817a",
+              "inverse-surface": "#0e0e0c",
+              "primary-fixed": "#d1e8dd",
+              "on-secondary-fixed-variant": "#7a5243",
+              "inverse-on-surface": "#9e9d98",
+              "surface-container-low": "#fcf9f3",
+              "surface-container-lowest": "#ffffff",
+              "on-background": "#383833"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #fffcf7; color: #383833; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .headline-serif { font-family: 'Noto Serif', serif; }
+        .asymmetric-image-mask { border-radius: 60% 40% 70% 30% / 30% 60% 40% 70%; }
+        .glass-nav { backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+    </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- TopNavBar -->
+<nav class="bg-[#fffcf7]/80 dark:bg-stone-900/80 backdrop-blur-md docked full-width top-0 sticky z-50 shadow-[0_12px_32px_rgba(56,56,51,0.06)] boundary via surface-container-low shift">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-serif italic text-[#546960] dark:text-[#d1e8dd]">The Digital Hearth</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#546960] dark:text-[#d1e8dd] font-bold border-b-2 border-[#546960] pb-1 font-['Plus_Jakarta_Sans']" href="#">Pregnancy</a>
+<a class="text-[#383833]/70 dark:text-stone-400 hover:text-[#546960] transition-colors font-['Plus_Jakarta_Sans']" href="#">Postpartum</a>
+<a class="text-[#383833]/70 dark:text-stone-400 hover:text-[#546960] transition-colors font-['Plus_Jakarta_Sans']" href="#">Newborn &amp; Child</a>
+<a class="text-[#383833]/70 dark:text-stone-400 hover:text-[#546960] transition-colors font-['Plus_Jakarta_Sans']" href="#">Inclusive Parenting</a>
+<a class="text-[#383833]/70 dark:text-stone-400 hover:text-[#546960] transition-colors font-['Plus_Jakarta_Sans']" href="#">Expert Consultation</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:bg-[#fcf9f3] p-2 rounded-full transition-all">account_circle</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:bg-[#fcf9f3] p-2 rounded-full transition-all">notifications</span>
+</div>
+</div>
+</nav>
+<!-- SideNavBar (Support Sanctuary) -->
+<aside class="bg-[#fcf9f3] dark:bg-stone-800 rounded-r-xl h-fit self-center fixed left-0 top-1/2 -translate-y-1/2 z-40 shadow-xl flex flex-col p-4 gap-4 hidden lg:flex">
+<div class="mb-2">
+<h3 class="font-['Plus_Jakarta_Sans'] font-bold text-xs uppercase tracking-wider text-primary">Support Sanctuary</h3>
+<p class="text-[10px] text-on-surface-variant">24/7 Support</p>
+</div>
+<button class="flex items-center gap-3 p-2 text-[#383833] hover:translate-x-1 transition-transform group">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">psychology</span>
+<span class="text-sm font-medium">Ask an Expert</span>
+</button>
+<button class="flex items-center gap-3 p-2 text-[#383833] hover:translate-x-1 transition-transform group">
+<span class="material-symbols-outlined text-error group-hover:scale-110 transition-transform">emergency_home</span>
+<span class="text-sm font-medium">Emergency</span>
+</button>
+<button class="mt-4 bg-primary text-white py-2 px-4 rounded-lg text-xs font-bold shadow-md hover:bg-primary-dim transition-colors">
+            Get Immediate Help
+        </button>
+</aside>
+<main class="max-w-7xl mx-auto px-6 lg:px-12 py-12">
+<!-- Hero & Trimester Tracker -->
+<header class="mb-16">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div>
+<h1 class="font-headline text-5xl md:text-6xl text-on-surface leading-tight mb-6">Your Sacred <br/><span class="italic text-primary">Pregnancy Journey</span></h1>
+<p class="font-body text-lg text-on-surface-variant leading-relaxed max-w-xl mb-8">
+                        Welcome to a space that honors every path to parenthood. Whether this is your first week or your last, we are here to support your mind, body, and spirit.
+                    </p>
+<!-- Trimester Progress -->
+<div class="bg-surface-container-low p-8 rounded-3xl">
+<div class="flex justify-between items-end mb-4">
+<div>
+<span class="text-sm font-bold text-primary uppercase tracking-widest">Currently In</span>
+<h3 class="text-2xl font-headline">Second Trimester</h3>
+</div>
+<span class="text-on-surface-variant font-medium">Week 24 of 40</span>
+</div>
+<div class="relative h-3 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="absolute top-0 left-0 h-full bg-primary rounded-full" style="width: 60%;"></div>
+</div>
+<div class="grid grid-cols-3 mt-4 text-[11px] font-bold text-on-surface-variant uppercase tracking-tighter">
+<div class="text-primary">1st Trimester</div>
+<div class="text-center text-primary">2nd Trimester</div>
+<div class="text-right">3rd Trimester</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="asymmetric-image-mask overflow-hidden shadow-2xl bg-primary-container h-[450px] w-full">
+<img alt="Peaceful morning" class="w-full h-full object-cover mix-blend-multiply opacity-80" data-alt="Pregnant person sitting peacefully by a sunlit window with soft morning light filtering through linen curtains" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCgDPy5scOkl1eJoyXYTirwUWGs9SRHUOBqH26LJ9RN2y-ovyn1E6b9q-P2RuGmD9-e-BXlCDQI1EfskRYC8L2qr6BpuK9DvBvUVTIZVVWYtvt-2kcFRN5ZY7pixyexcxzzxS6a0rZywqrYh-Y3uK-zarpibIQHHJ7TkC8FsJK1qX69zkKFV6-NOPhbAA1QCfPXy3W9Y0peu-DUihhvJ6MADi8jd7neEGzXtjAJE5qQbtSeM0EBoAcuI_fGmzoCNQss9cCeXVDzB2N"/>
+</div>
+<!-- Overlapping Card -->
+<div class="absolute -bottom-6 -left-6 bg-secondary-container p-6 rounded-2xl shadow-xl max-w-xs">
+<p class="font-headline text-on-secondary-container italic text-lg leading-snug">"Your body is a home, a vessel, and a miracle in constant motion."</p>
+</div>
+</div>
+</div>
+</header>
+<!-- Week of the Journey Bento Grid -->
+<section class="mb-24">
+<div class="flex items-center gap-4 mb-10">
+<h2 class="font-headline text-3xl">Week 24: <span class="text-primary italic">The Golden Glow</span></h2>
+<div class="h-px flex-1 bg-outline-variant/20"></div>
+<button class="flex items-center gap-2 text-primary font-bold hover:gap-3 transition-all">
+                    Explore all weeks <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Baby Development -->
+<div class="md:col-span-7 bg-surface-container-low rounded-[2rem] p-10 flex flex-col justify-between overflow-hidden relative">
+<div class="relative z-10">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary p-2 bg-primary-container rounded-xl">child_care</span>
+<h4 class="font-bold text-xl">Baby's Development</h4>
+</div>
+<p class="text-lg leading-relaxed text-on-surface-variant mb-8">
+                            Your baby is now the size of an <span class="font-bold text-primary italic">ear of corn</span>. Their inner ear is fully developed, meaning they can feel themselves floating and responding to your movements and voice.
+                        </p>
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-1">check_circle</span>
+<span>Lungs are producing surfactant to help them breathe after birth.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-1">check_circle</span>
+<span>Taste buds are forming—they can taste the flavors of your meals!</span>
+</li>
+</ul>
+</div>
+<div class="absolute -right-12 -bottom-12 w-64 h-64 bg-primary/5 rounded-full blur-3xl"></div>
+</div>
+<!-- Nutrition Advisor -->
+<div class="md:col-span-5 bg-tertiary-container/30 rounded-[2rem] p-10 border border-tertiary-container">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-tertiary p-2 bg-tertiary-container rounded-xl">restaurant</span>
+<h4 class="font-bold text-xl">Nutrition Sanctuary</h4>
+</div>
+<div class="space-y-6">
+<div class="p-4 bg-white/60 rounded-2xl">
+<span class="text-xs font-bold text-tertiary uppercase tracking-widest block mb-1">Focus Nutrient</span>
+<p class="font-headline text-lg italic">Iron &amp; Vitamin C</p>
+<p class="text-sm mt-2 text-on-surface-variant">Combine spinach with lemon juice to maximize absorption for energy levels.</p>
+</div>
+<div class="relative h-48 rounded-2xl overflow-hidden shadow-lg">
+<img alt="Fresh berries and greens" class="w-full h-full object-cover" data-alt="Artistic flat lay of vibrant fresh berries, leafy greens, and citrus slices on a textured stone surface with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsM4B8iEYFJqOZKEm6yqmdyuO5uV12q3Oqk59wVZvcR9HmrPh7Yo-3lZlpCGbC_0wCTFsPPI4MeK33jqn-WnDzz5d1HpAMitL4Jc00XYiDCxYHgNFzfMP3UztoFcnw_z98d3-1pkvZTrIvM79jr49URFeAYI8FUF3hBeClm3FaqA_3WRgeeCOE-kU58CWJWGznv8PqZKzBJDyiRGrWZjpgHBg9WGOL6Ab6t4xyUBUDSoio1KXZ44i_ZsZfwiV0Q8Dkrv2somdqZn_6"/>
+</div>
+</div>
+</div>
+<!-- Health & Wellness Tips -->
+<div class="md:col-span-4 bg-secondary-container/20 rounded-[2rem] p-8 border border-secondary-container/40">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-secondary p-2 bg-secondary-container rounded-xl">self_improvement</span>
+<h4 class="font-bold text-xl">Mindful Wellness</h4>
+</div>
+<p class="text-on-surface-variant mb-6 leading-relaxed">As your bump grows, lower back pressure is common. Try gentle pelvic tilts or warm epsom salt baths.</p>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-white rounded-full text-xs font-medium text-secondary shadow-sm">Prenatal Yoga</span>
+<span class="px-3 py-1 bg-white rounded-full text-xs font-medium text-secondary shadow-sm">Sleep Support</span>
+</div>
+</div>
+<!-- CTA Section: Expert Consultation -->
+<div class="md:col-span-8 bg-primary rounded-[2rem] p-10 text-white flex flex-col md:flex-row items-center gap-10 shadow-2xl relative overflow-hidden">
+<div class="relative z-10">
+<h3 class="font-headline text-3xl mb-4">Navigating uncertainty?</h3>
+<p class="text-primary-container/90 mb-8 max-w-md">Our inclusive network of doctors and midwives are ready to provide non-judgmental, personalized care whenever you need it.</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-white text-primary px-8 py-3 rounded-xl font-bold hover:bg-primary-container transition-colors shadow-lg">Consult a Doctor</button>
+<button class="bg-primary-dim border border-primary-container/30 px-8 py-3 rounded-xl font-bold hover:bg-primary-dim/80 transition-colors">Access Resources</button>
+</div>
+</div>
+<div class="relative z-10 hidden lg:block">
+<div class="w-48 h-48 rounded-full border-4 border-primary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-6xl text-primary-container" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+</div>
+</div>
+<!-- Decorative background shimmer -->
+<div class="absolute inset-0 bg-gradient-to-tr from-primary via-primary-dim to-primary-container opacity-20"></div>
+</div>
+</div>
+</section>
+<!-- Community Wisdom Section -->
+<section class="mb-20">
+<h2 class="font-headline text-3xl mb-12 text-center italic">Wisdom from the Hearth</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface-container-high p-8 rounded-3xl relative">
+<span class="material-symbols-outlined absolute -top-4 -left-2 text-4xl text-secondary opacity-30">format_quote</span>
+<p class="font-body text-on-surface-variant italic mb-6">"Taking it day by day helped me manage the anxiety of the second trimester. Listening to my body's cues was my biggest win."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-slate-300 overflow-hidden">
+<img alt="Community member" class="w-full h-full object-cover" data-alt="Portrait of a smiling Black woman with natural hair and warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAc2BnttKl9JAM26fwtaWhe6aSW2R5ff71ToUMlwAIXIkMiK3iYcnYINhm_MOtaVSyfRu5vDMz6qbwOKfrMByQxHhRJDb4-2BQsnFA16CFqnIIL6l5UAIBOy9uw16xIXSO5Br4YpU5O39cMI-OmZjeKPHMSKCEa0-nNv9tTRCltR2kGsFOsbasWJWE8Sf9FPK2RHEnYjVxd8ZzH90IOz0ySW7scr59hUnxMIJD8c9R9U-rgxR_lXpbrHz9dVTnxFhY5DWUKzmNfJRQP"/>
+</div>
+<div>
+<p class="text-sm font-bold">Amara T.</p>
+<p class="text-xs text-on-surface-variant">Week 32</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-high p-8 rounded-3xl relative">
+<span class="material-symbols-outlined absolute -top-4 -left-2 text-4xl text-secondary opacity-30">format_quote</span>
+<p class="font-body text-on-surface-variant italic mb-6">"Finding a community that understood our non-traditional path to parenthood made all the difference in our journey."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-slate-300 overflow-hidden">
+<img alt="Community member" class="w-full h-full object-cover" data-alt="Close up portrait of a smiling person with short hair and diverse ethnic background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_6WmI6JjRDdmtJyL69-gTUE4bcN0Za_tPU7QgHml_nHzcz6zmwuR1GwO8U9wK5732Jj7Hsn-p2iEETH7oKSHN3E5l2NF2frjXz0qwyOddenQ3Y6jwC80jNZqjaoLbwb2RwTroWQsKTtvHZ2rBiEEXk1zusbb5bilWtfcE5fqled0I901PodruDt39kwWIMqFJ3uQpF07LA03TSGu52ULox6Nz1rMyry2Mdhj1msrUl36Nm4pT1cMbnFzNr604W-Paru6SbIbp1fBh"/>
+</div>
+<div>
+<p class="text-sm font-bold">Jordan L.</p>
+<p class="text-xs text-on-surface-variant">Week 28</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-high p-8 rounded-3xl relative">
+<span class="material-symbols-outlined absolute -top-4 -left-2 text-4xl text-secondary opacity-30">format_quote</span>
+<p class="font-body text-on-surface-variant italic mb-6">"Don't compare your bump to others. Every pregnancy is a unique story being written in real-time."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-slate-300 overflow-hidden">
+<img alt="Community member" class="w-full h-full object-cover" data-alt="Portrait of a smiling person with freckles and gentle expression in natural sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAZXx-1XJpWeKUYQc4N5QVDiT7-9euTaJ4lQzrvDzRtajbG-MVg7iCpxVlmHTOzKuhEjHBRDtNxqQ6kQvZLyEk0QUZPcv2j9K0zPoocD_ra0bfrAJ7aW2jDEhGtJ4-LXJ2WpePj4lje-vaL4Rg6OqaBe7r-UxiHjuf-Gf1Pls6rRNHlxOwfvdwaWlVQrf6qns8B0UlkcX03D8VwbYDy6NusYMc9lFoRHZTZzhW7g4sPbkTD1JTMDJhKA1k2uqr7bXnvTnNofL9uw0A"/>
+</div>
+<div>
+<p class="text-sm font-bold">Elena R.</p>
+<p class="text-xs text-on-surface-variant">Newborn Phase</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#eae8e0] dark:bg-stone-950 full-width mt-20 transition-all">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 px-12 py-16 w-full max-w-7xl mx-auto">
+<div class="flex flex-col gap-4">
+<div class="text-lg font-serif text-[#546960]">The Digital Hearth</div>
+<p class="font-['Plus_Jakarta_Sans'] body-sm leading-relaxed text-[#383833]/60 dark:text-stone-500">
+                    © 2024 The Digital Hearth. An inclusive space for every family.
+                </p>
+</div>
+<div class="flex flex-col gap-3">
+<h5 class="font-bold text-sm uppercase tracking-widest text-primary mb-2">Company</h5>
+<a class="text-[#383833]/60 dark:text-stone-500 hover:text-[#546960] transition-colors font-['Plus_Jakarta_Sans'] text-sm" href="#">About Us</a>
+<a class="text-[#383833]/60 dark:text-stone-500 hover:text-[#546960] transition-colors font-['Plus_Jakarta_Sans'] text-sm" href="#">Community Forum</a>
+</div>
+<div class="flex flex-col gap-3">
+<h5 class="font-bold text-sm uppercase tracking-widest text-primary mb-2">Resources</h5>
+<a class="text-[#383833]/60 dark:text-stone-500 hover:text-[#546960] transition-colors font-['Plus_Jakarta_Sans'] text-sm" href="#">Resource Library</a>
+<a class="text-[#383833]/60 dark:text-stone-500 hover:text-[#546960] transition-colors font-['Plus_Jakarta_Sans'] text-sm" href="#">Emergency Support</a>
+</div>
+<div class="flex flex-col gap-3">
+<h5 class="font-bold text-sm uppercase tracking-widest text-primary mb-2">Connect</h5>
+<a class="text-[#383833]/60 dark:text-stone-500 hover:text-[#546960] transition-colors font-['Plus_Jakarta_Sans'] text-sm" href="#">Language Selector</a>
+<div class="flex gap-4 mt-2">
+<span class="material-symbols-outlined text-primary cursor-pointer opacity-70 hover:opacity-100">share</span>
+<span class="material-symbols-outlined text-primary cursor-pointer opacity-70 hover:opacity-100">favorite</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Inclusive Parenting | The Digital Hearth</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "outline-variant": "#bbb9b2",
+              "surface-dim": "#e4e3da",
+              "error": "#af3d3b",
+              "tertiary-dim": "#5d527c",
+              "background": "#fffcf7",
+              "on-primary-container": "#42564e",
+              "secondary": "#845a4c",
+              "on-primary-fixed": "#2f433c",
+              "primary": "#546960",
+              "inverse-primary": "#e7fff3",
+              "tertiary-fixed": "#d8cafb",
+              "tertiary-fixed-dim": "#cabded",
+              "surface-tint": "#546960",
+              "surface-container": "#f6f3ec",
+              "surface": "#fffcf7",
+              "on-error": "#ffffff",
+              "on-surface": "#383833",
+              "secondary-container": "#ffdbcf",
+              "tertiary": "#695e88",
+              "surface-container-highest": "#eae8e0",
+              "on-primary": "#ffffff",
+              "primary-fixed-dim": "#c3dacf",
+              "secondary-fixed-dim": "#fec8b6",
+              "on-primary-fixed-variant": "#4b6057",
+              "on-tertiary-container": "#4c416a",
+              "on-secondary-fixed": "#5a3629",
+              "error-dim": "#67040d",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#65655e",
+              "on-tertiary-fixed-variant": "#554a73",
+              "on-tertiary-fixed": "#382e55",
+              "surface-variant": "#eae8e0",
+              "error-container": "#fa746f",
+              "tertiary-container": "#d8cafb",
+              "on-secondary-container": "#6f483a",
+              "secondary-dim": "#764f40",
+              "surface-bright": "#fffcf7",
+              "surface-container-high": "#f0eee6",
+              "primary-container": "#d1e8dd",
+              "primary-dim": "#485d54",
+              "on-tertiary": "#ffffff",
+              "secondary-fixed": "#ffdbcf",
+              "on-error-container": "#6e0a12",
+              "outline": "#81817a",
+              "inverse-surface": "#0e0e0c",
+              "primary-fixed": "#d1e8dd",
+              "on-secondary-fixed-variant": "#7a5243",
+              "inverse-on-surface": "#9e9d98",
+              "surface-container-low": "#fcf9f3",
+              "surface-container-lowest": "#ffffff",
+              "on-background": "#383833"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #fffcf7; color: #383833; }
+        h1, h2, h3 { font-family: 'Noto Serif', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .bento-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 1.5rem; }
+    </style>
+</head>
+<body class="bg-surface selection:bg-primary-container">
+<!-- TopNavBar -->
+<header class="bg-[#fffcf7]/80 dark:bg-stone-900/80 backdrop-blur-md text-[#383833] docked full-width top-0 sticky z-50 shadow-[0_12px_32px_rgba(56,56,51,0.06)]">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-serif italic text-[#546960] dark:text-[#d1e8dd]">The Digital Hearth</div>
+<nav class="hidden lg:flex items-center gap-8 font-body text-sm">
+<a class="text-[#383833]/70 dark:text-stone-400 hover:text-[#546960] transition-colors" href="#">Pregnancy</a>
+<a class="text-[#383833]/70 dark:text-stone-400 hover:text-[#546960] transition-colors" href="#">Postpartum</a>
+<a class="text-[#383833]/70 dark:text-stone-400 hover:text-[#546960] transition-colors" href="#">Newborn &amp; Child</a>
+<a class="text-[#546960] dark:text-[#d1e8dd] font-bold border-b-2 border-[#546960] pb-1" href="#">Inclusive Parenting</a>
+<a class="text-[#383833]/70 dark:text-stone-400 hover:text-[#546960] transition-colors" href="#">Expert Consultation</a>
+</nav>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex items-center bg-surface-container rounded-full px-4 py-1.5">
+<span class="material-symbols-outlined text-on-surface-variant text-xl">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-32" placeholder="Search resources..." type="text"/>
+</div>
+<span class="material-symbols-outlined text-on-surface cursor-pointer p-2 hover:bg-[#fcf9f3] rounded-full transition-all">notifications</span>
+<span class="material-symbols-outlined text-on-surface cursor-pointer p-2 hover:bg-[#fcf9f3] rounded-full transition-all" data-icon="account_circle">account_circle</span>
+</div>
+</div>
+</header>
+<!-- SideNavBar (Support Sanctuary) -->
+<aside class="hidden xl:flex bg-[#fcf9f3] dark:bg-stone-800 rounded-r-xl h-fit self-center fixed left-0 z-40 shadow-xl flex flex-col p-4 gap-4 transition-transform ease-in-out duration-500 hover:translate-x-1">
+<div class="mb-2">
+<h4 class="font-headline text-primary font-bold text-xs uppercase tracking-widest">Support Sanctuary</h4>
+<p class="text-[10px] text-on-surface-variant">We are here for you 24/7</p>
+</div>
+<button class="flex items-center gap-3 p-3 bg-[#546960] text-white rounded-lg group">
+<span class="material-symbols-outlined" data-icon="psychology">psychology</span>
+<span class="text-sm font-medium">Ask an Expert</span>
+</button>
+<button class="flex items-center gap-3 p-3 text-[#383833] hover:bg-surface-container-high rounded-lg transition-colors">
+<span class="material-symbols-outlined" data-icon="emergency_home">emergency_home</span>
+<span class="text-sm font-medium">Emergency Helpline</span>
+</button>
+<div class="mt-4 pt-4 border-t border-outline-variant/20">
+<button class="text-[10px] font-bold text-primary underline">Get Immediate Help</button>
+</div>
+</aside>
+<main class="max-w-7xl mx-auto px-6 lg:px-12 pt-12">
+<!-- Hero Section -->
+<section class="relative overflow-hidden rounded-3xl mb-20">
+<div class="absolute inset-0 z-0">
+<img alt="Inclusive Family" class="w-full h-full object-cover opacity-90" data-alt="tender moment of two fathers holding their newborn baby in a sunlit modern nursery with soft natural lighting and warm atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhNrgWsMc4ueXCBhf1GYBXFAqS55S7qo2wY107P57HhTN-QtvehnovXpLIpsCZlxNDLM0aA-G7YqeWC4s-FZLG0eA9FW828FuSQHs_upP6zXRnX5RuJwsQg4Tua6ZRkDCqJc-RAe5jnvvAg4-dn6Ow7Jx-KNTQXRQ__v55m3U9ASFk3FiucaWQidhDO5hVOPQIiVgttzKnMoVQOO6c8n21RKpbndlofz6y6jNZPWw3Qlo36HkxQ76_8ymurfV8sYWZ1wkR1Sns3_ss"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/60 to-transparent"></div>
+</div>
+<div class="relative z-10 px-12 py-24 md:py-32 max-w-2xl">
+<h1 class="text-5xl md:text-7xl text-white font-headline leading-tight mb-6">Every family is a <span class="italic">masterpiece</span>.</h1>
+<p class="text-white/90 text-lg md:text-xl font-body leading-relaxed mb-8">A curated sanctuary for LGBTQ+ parents and surrogacy journeys. We provide the guidance, warmth, and community you deserve.</p>
+<div class="flex gap-4">
+<button class="bg-white text-primary px-8 py-3 rounded-full font-bold shadow-lg hover:scale-105 transition-transform">Explore Guidance</button>
+<button class="bg-transparent border-2 border-white/40 text-white backdrop-blur-md px-8 py-3 rounded-full font-bold hover:bg-white/10 transition-colors">Join Community</button>
+</div>
+</div>
+</section>
+<!-- Bento Grid for Guidance & Resources -->
+<section class="mb-24">
+<div class="mb-12">
+<h2 class="text-3xl font-headline text-on-surface">Foundations of Support</h2>
+<div class="w-20 h-1 bg-secondary-container mt-2"></div>
+</div>
+<div class="bento-grid">
+<!-- Large Feature: Surrogacy Guidance -->
+<div class="col-span-12 lg:col-span-7 bg-surface-container-low p-8 rounded-3xl flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-center gap-2 text-primary mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">volunteer_activism</span>
+<span class="text-xs font-bold uppercase tracking-widest">Surrogacy Guidance</span>
+</div>
+<h3 class="text-3xl font-headline mb-4">Navigating Your Journey with Intention</h3>
+<p class="text-on-surface-variant font-body leading-relaxed mb-6 max-w-lg">From legal frameworks to the emotional nuances of the relationship with your surrogate, our expert-led modules help you move through the process with confidence and grace.</p>
+</div>
+<div class="flex items-end justify-between gap-4">
+<button class="text-primary font-bold flex items-center gap-2 group">
+                            Access Surrogacy Toolkit 
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<img class="w-32 h-32 object-cover rounded-2xl shadow-sm rotate-3 hover:rotate-0 transition-transform" data-alt="hands of intended parents and a surrogate mother resting together on a wooden table, symbolizing unity and partnership" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARdkPqt31IGrIFUM7iM0N2szbYsfcplO9LiVmASnB-amCGktuW3ehkmMzNqD6DX8ORofbvwPm3mqS2qK5f7mXtRu7kFpwWJ0Rfe0OzTm8kPIyLV_W1aBanv4m-PkbDWpg0nnNTe2biBBmRgMABAahgKV7-FSI3hsNe0cNvYp8wfbhgPnUD1UVkpvjIIDF7agxn_rMY2TAhKtWlcxcYA7xihIVptXIbFNxNVKIWncazsVmbndpkdTGTbavBo0LeiQ9SDfCYS811thll"/>
+</div>
+</div>
+<!-- Emotional Support -->
+<div class="col-span-12 md:col-span-6 lg:col-span-5 bg-tertiary-container/30 p-8 rounded-3xl flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-tertiary text-4xl mb-4">favorite</span>
+<h3 class="text-2xl font-headline mb-2">Emotional Support Resources</h3>
+<p class="text-on-tertiary-container/80 text-sm leading-relaxed">Tailored mental health support for the unique stressors of diverse family building.</p>
+</div>
+<ul class="mt-6 space-y-3">
+<li class="flex items-center gap-3 text-sm text-on-tertiary-container font-medium">
+<span class="w-1.5 h-1.5 bg-tertiary rounded-full"></span> 1-on-1 Affirming Therapy
+                        </li>
+<li class="flex items-center gap-3 text-sm text-on-tertiary-container font-medium">
+<span class="w-1.5 h-1.5 bg-tertiary rounded-full"></span> Support Groups for Dads &amp; Moms
+                        </li>
+<li class="flex items-center gap-3 text-sm text-on-tertiary-container font-medium">
+<span class="w-1.5 h-1.5 bg-tertiary rounded-full"></span> Mindfulness for Intended Parents
+                        </li>
+</ul>
+</div>
+<!-- Child Development -->
+<div class="col-span-12 md:col-span-6 lg:col-span-4 bg-secondary-container/20 p-8 rounded-3xl flex flex-col border border-outline-variant/10">
+<h3 class="text-xl font-headline mb-4">Development for Diverse Families</h3>
+<p class="text-sm text-on-surface-variant mb-6 leading-relaxed">Tips on discussing family structure with your child and building a diverse social circle.</p>
+<div class="mt-auto">
+<img class="w-full h-40 object-cover rounded-xl mb-4" data-alt="a diverse group of children playing together in a bright, modern nursery school setting with wooden toys" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtsArAK3VGiVJoNUVpAAaW--L5NrtYPydqLymWmSXAI5p5PokZXpXWka2qGMDhK6p3P1qRwz_XAla7crIvt_rnzueXxqNrJrUQvAReD0Cxai1XMX7jRQOAJ5MeCv0Qxokz-koRyuNMxlf-0Jid6i15eL1exVrhOnCNuiITCMH6rfdxUmDQBYDvezAW9jQZFMwwNKKykGZcD8HoQMvxhuP1g_5zpm7GT0cu1SIUwWkiVEF_ojAAW9g3qR2QTyKsS-z_SP43d8WDh-Wm"/>
+<button class="w-full py-2 border-b border-primary text-primary text-xs font-bold uppercase tracking-widest text-left">Read the Guide</button>
+</div>
+</div>
+<!-- Guidance Checklists -->
+<div class="col-span-12 lg:col-span-8 bg-surface-container-highest p-8 rounded-3xl flex flex-col lg:flex-row items-center gap-8">
+<div class="lg:w-1/2">
+<h3 class="text-2xl font-headline mb-4">Inclusive Parenting Guidance</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Downloadable checklists to help you navigate school meetings, healthcare interactions, and legal documentation.</p>
+<div class="flex flex-wrap gap-2">
+<span class="bg-white px-3 py-1 rounded-full text-[10px] font-bold text-primary uppercase shadow-sm">Legal Prep</span>
+<span class="bg-white px-3 py-1 rounded-full text-[10px] font-bold text-primary uppercase shadow-sm">Birth Plan</span>
+<span class="bg-white px-3 py-1 rounded-full text-[10px] font-bold text-primary uppercase shadow-sm">Nursery Essentials</span>
+</div>
+</div>
+<div class="lg:w-1/2 w-full space-y-3">
+<div class="bg-white/60 p-4 rounded-xl flex items-center justify-between group hover:bg-white transition-colors cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">download</span>
+<span class="text-sm font-medium">LGBTQ+ Legal Rights Guide 2024</span>
+</div>
+<span class="material-symbols-outlined text-outline text-sm">open_in_new</span>
+</div>
+<div class="bg-white/60 p-4 rounded-xl flex items-center justify-between group hover:bg-white transition-colors cursor-pointer">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">download</span>
+<span class="text-sm font-medium">Inclusion in Early Childhood Care</span>
+</div>
+<span class="material-symbols-outlined text-outline text-sm">open_in_new</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Community Stories Section (Asymmetrical Layout) -->
+<section class="mb-24 py-16 px-8 bg-surface-container-low rounded-[3rem] relative overflow-hidden">
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-secondary-container/40 blur-3xl rounded-full"></div>
+<div class="flex flex-col lg:flex-row gap-16 items-center">
+<div class="lg:w-1/2 order-2 lg:order-1">
+<div class="relative">
+<img class="w-full aspect-[4/5] object-cover rounded-[2rem] shadow-2xl" data-alt="lifestyle portrait of a two-mother family laughing together in a garden, capturing a genuine moment of joy and connection" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5IM_GyACN-TytZALm86qbpMS5SUoNf2xl6300oO5BNMtygrHp4Fq0Ol2USyCsczNyAEdFT2YZkOms-W-luUWtz_Iee9bdTKmEEtMGjydTowZ6BKmKQr3UnUR1ZgJbjX4vmy8aIx8PGkd0fcFJ0cTBRCcGFZJ3rkHRj0M0XkkJBa9x8fw3q-7AcvebJwROrZFtdtL2lpsPSTNS2Ylot1Q322rTiKQuuN7EC7IRWJjLhooOaEQLRLXryYXCJ_pLCCc7pmgvz5ZVUnRX"/>
+<div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-2xl shadow-xl max-w-xs hidden md:block">
+<p class="font-headline italic text-on-surface mb-2">"We finally found a space that understands our journey. The Hearth isn't just an app; it's our village."</p>
+<span class="text-xs font-bold text-primary">— Sarah &amp; Elena, Parents via Surrogacy</span>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2 order-1 lg:order-2">
+<h2 class="text-4xl font-headline mb-6">Stories from the Hearth</h2>
+<p class="text-lg text-on-surface-variant font-body leading-relaxed mb-8">Connection is the heart of our sanctuary. Read shared experiences from families who have navigated the same paths, celebrated the same milestones, and overcome the same hurdles.</p>
+<div class="space-y-6">
+<div class="border-l-4 border-primary pl-6">
+<h4 class="font-bold text-lg mb-1">Building a "Grown with Love" Library</h4>
+<p class="text-sm text-on-surface-variant mb-3">How we curated books for our son that reflect his two dads and surrogate auntie.</p>
+<a class="text-xs font-bold text-primary uppercase tracking-widest hover:underline" href="#">Read Story</a>
+</div>
+<div class="border-l-4 border-outline-variant pl-6">
+<h4 class="font-bold text-lg mb-1">The First Legal Hurdle</h4>
+<p class="text-sm text-on-surface-variant mb-3">Reflecting on the emotional journey of second-parent adoption.</p>
+<a class="text-xs font-bold text-primary uppercase tracking-widest hover:underline" href="#">Read Story</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Community Join CTA -->
+<section class="mb-32 text-center max-w-3xl mx-auto">
+<span class="material-symbols-outlined text-primary text-5xl mb-6">nest_eco_leaf</span>
+<h2 class="text-4xl font-headline mb-4">Join our inclusive village.</h2>
+<p class="text-on-surface-variant mb-10">Receive weekly wisdom, resource updates, and community event invites tailored to your family's needs.</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<input class="flex-grow rounded-full border-none bg-surface-container-high px-6 py-4 focus:ring-2 focus:ring-primary/20" placeholder="Your email address" type="email"/>
+<button class="bg-primary text-white px-10 py-4 rounded-full font-bold shadow-md hover:bg-primary-dim transition-colors">Join Now</button>
+</div>
+<p class="text-[10px] text-outline mt-4 uppercase tracking-widest">We respect your privacy. No clinical coldness, just warmth.</p>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#eae8e0] dark:bg-stone-950 full-width mt-20">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 px-12 py-16 w-full max-w-7xl mx-auto font-body text-sm leading-relaxed text-[#383833]/60 dark:text-stone-500">
+<div class="lg:col-span-1">
+<div class="text-lg font-serif text-[#546960] mb-6">The Digital Hearth</div>
+<p class="mb-6">An inclusive sanctuary where every family structure is celebrated and supported through evidence-based guidance and communal wisdom.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors">language</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors">share</span>
+</div>
+</div>
+<div>
+<h5 class="text-[#383833] dark:text-stone-300 font-bold mb-6">Explore</h5>
+<ul class="space-y-4">
+<li><a class="hover:text-[#546960] transition-colors" href="#">About Us</a></li>
+<li><a class="hover:text-[#546960] transition-colors" href="#">Community Forum</a></li>
+<li><a class="hover:text-[#546960] transition-colors" href="#">Resource Library</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-[#383833] dark:text-stone-300 font-bold mb-6">Support</h5>
+<ul class="space-y-4">
+<li><a class="hover:text-[#546960] transition-colors" href="#">Emergency Support</a></li>
+<li><a class="hover:text-[#546960] transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-[#546960] transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-[#383833] dark:text-stone-300 font-bold mb-6">Contact</h5>
+<p class="mb-4">support@digitalhearth.com</p>
+<p>124 Sanctuary Way, Editorial District<br/>NY 10012</p>
+</div>
+</div>
+<div class="border-t border-outline-variant/10 px-12 py-6 text-center max-w-7xl mx-auto">
+<p class="text-[10px] uppercase tracking-widest">© 2024 The Digital Hearth. An inclusive space for every family.</p>
+</div>
+</footer>
+</body></html>
